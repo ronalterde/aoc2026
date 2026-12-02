@@ -8,7 +8,7 @@ def read_input_numbers_from_file(filename):
 
 def create_histogram(numbers):
     hist = dict()
-    for i in input_numbers:
+    for i in numbers:
       if i in hist:
         hist[i] += 1
       else:
